@@ -1,0 +1,94 @@
+{
+    "summary": {
+        "total_records": 10,
+        "qualified_records": 9,
+        "overall_mean": 76.89,
+        "minimum_score": 55.0,
+        "maximum_score": 95.0,
+        "branch_statistics": {
+            "CSE": {
+                "count": 4,
+                "mean": 79.0,
+                "min": 55.0,
+                "max": 92.0
+            },
+            "ECE": {
+                "count": 2,
+                "mean": 85.5,
+                "min": 76.0,
+                "max": 95.0
+            },
+            "IT": {
+                "count": 3,
+                "mean": 68.33,
+                "min": 64.0,
+                "max": 73.0
+            }
+        }
+    },
+    "students": [
+        {
+            "ID": "101",
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": "88",
+            "Status": "Pass"
+        },
+        {
+            "ID": "102",
+            "Name": "Diya",
+            "Branch": "ECE",
+            "Score": "76",
+            "Status": "Pass"
+        },
+        {
+            "ID": "103",
+            "Name": "Kabir",
+            "Branch": "CSE",
+            "Score": "92",
+            "Status": "Pass"
+        },
+        {
+            "ID": "104",
+            "Name": "Meera",
+            "Branch": "IT",
+            "Score": "64",
+            "Status": "Pass"
+        },
+        {
+            "ID": "106",
+            "Name": "Anaya",
+            "Branch": "CSE",
+            "Score": "81",
+            "Status": "Pass"
+        },
+        {
+            "ID": "107",
+            "Name": "Ishaan",
+            "Branch": "IT",
+            "Score": "73",
+            "Status": "Pass"
+        },
+        {
+            "ID": "108",
+            "Name": "Sara",
+            "Branch": "ECE",
+            "Score": "95",
+            "Status": "Pass"
+        },
+        {
+            "ID": "109",
+            "Name": "Vivaan",
+            "Branch": "CSE",
+            "Score": "55",
+            "Status": "Pass"
+        },
+        {
+            "ID": "110",
+            "Name": "Tara",
+            "Branch": "IT",
+            "Score": "68",
+            "Status": "Pass"
+        }
+    ]
+}
