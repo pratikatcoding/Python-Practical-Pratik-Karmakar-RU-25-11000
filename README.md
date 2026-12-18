@@ -1,1 +1,0 @@
-# Python-Practical-Pratik-Karmakar-RU-25-11000
